@@ -50,7 +50,7 @@ float boxMinX = -1.10; // left edge (cm)-930, 1030, -300
 float boxMaxX = 1.10; // right edge 1079, 1150, -300
 float boxMinY =  0.00;   // bottom of wall -10, 10, -800
 float boxMaxY =  2.15; // top of wall-30, 2130, -510
-float boxMinZ = -2.00;  // closest to camera 20, 1350, -20
+float boxMinZ = -7.00;  // closest to camera 20, 1350, -20
 float boxMaxZ =  7.00;  // farthest from camera 120, 1450, -2050
 // Adjust these numbers according to your actual wall location
 
